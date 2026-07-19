@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Pic Data Map</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #0f172a;
+  }
+  iframe {
+    width: 100%;
+    height: 100vh;
+    border: none;
+    display: block;
+  }
+  #loading {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #94a3b8;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    font-size: 0.95rem;
+    background: #0f172a;
+  }
+</style>
+</head>
+<body>
+  <div id="loading">Cargando…</div>
+  <iframe id="content" title="Pic Data Map" onload="document.getElementById('loading').style.display='none'"></iframe>
+  <script>
+    document.getElementById('content').src = atob("aHR0cHM6Ly9waWMtZGF0YS1tYXAubG92YWJsZS5hcHA=");
+  </script>
+</body>
+</html>
